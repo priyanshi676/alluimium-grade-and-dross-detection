@@ -1,0 +1,48 @@
+{
+  "model": "AlloyForge Grade Detection",
+  "algorithm": "Extra Trees",
+  "input_features_in_order": [
+    "Si",
+    "Fe",
+    "Cu",
+    "Mn",
+    "Mg",
+    "Zn",
+    "Ni",
+    "Ti",
+    "Pb",
+    "Sn",
+    "Al"
+  ],
+  "input_units": "wt % (spectrometer)",
+  "output_classes_by_index": [
+    "1050",
+    "6063",
+    "ADC12",
+    "LM2",
+    "LM24",
+    "LM25",
+    "LM4",
+    "LM6"
+  ],
+  "best_params": {
+    "n_estimators": 300,
+    "min_samples_leaf": 1,
+    "max_features": 0.5,
+    "max_depth": null
+  },
+  "test_metrics": {
+    "Accuracy": 0.9625,
+    "Balanced accuracy": 0.9555,
+    "Precision (macro)": 0.9571,
+    "Recall (macro)": 0.9555,
+    "F1 (macro)": 0.9562,
+    "F1 (weighted)": 0.9622,
+    "Cohen's kappa": 0.9567,
+    "MCC": 0.9567,
+    "ROC-AUC (OvR, macro)": 0.9974,
+    "Log loss": 0.1129
+  },
+  "recommended_confidence_threshold": 0.8,
+  "trained_on_rows": 2400
+}

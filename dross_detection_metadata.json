@@ -1,0 +1,68 @@
+{
+  "model": "AlloyForge Dross Detection",
+  "algorithm": "Logistic Regression",
+  "numeric_inputs": [
+    "melt_temp_C",
+    "holding_time_min",
+    "Mg_pct",
+    "Fe_pct",
+    "Si_pct",
+    "flux_kg_per_ton",
+    "stirring_rpm",
+    "scrap_ratio_pct",
+    "humidity_pct",
+    "charge_moisture_pct",
+    "skim_interval_min",
+    "degassing_time_min",
+    "melt_weight_kg"
+  ],
+  "categorical_inputs": {
+    "furnace_type": [
+      "Crucible",
+      "Induction",
+      "Reverberatory",
+      "Rotary"
+    ],
+    "shift": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "output": "probability of dross (class 1)",
+  "decision_threshold": 0.54,
+  "risk_bands": {
+    "LOW": [
+      0.0,
+      0.324
+    ],
+    "MEDIUM": [
+      0.324,
+      0.54
+    ],
+    "HIGH": [
+      0.54,
+      1.0
+    ]
+  },
+  "best_params": {
+    "penalty": "l2",
+    "C": 0.1743328822199989
+  },
+  "test_metrics": {
+    "Accuracy": 0.82,
+    "Balanced accuracy": 0.8212,
+    "Precision": 0.6838,
+    "Recall (sensitivity)": 0.8247,
+    "Specificity": 0.8177,
+    "F1 score": 0.7477,
+    "F2 score": 0.7921,
+    "MCC": 0.6161,
+    "Cohen's kappa": 0.6097,
+    "ROC-AUC": 0.9095,
+    "PR-AUC": 0.8408,
+    "Log loss": 0.389,
+    "Brier score": 0.1261
+  },
+  "trained_on_rows": 3000
+}
